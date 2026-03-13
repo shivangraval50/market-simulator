@@ -1,0 +1,8 @@
+{
+  "events_processed": 500000,
+  "total_time_seconds": 3.300035238265991,
+  "throughput_eps": 151513.53361387918,
+  "trades_executed": 403505,
+  "avg_slippage_bps": 2.570953718103057,
+  "total_volume": 10295760
+}
