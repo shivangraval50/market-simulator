@@ -1,0 +1,38 @@
+{
+  "event_processing": {
+    "total_events": 500000,
+    "total_time_seconds": 0.08808684349060059,
+    "throughput_eps": 5676216.5629575895,
+    "avg_latency_us": 0.0974305,
+    "p50_latency_us": 0.0,
+    "p95_latency_us": 1.0,
+    "p99_latency_us": 1.25,
+    "max_latency_us": 1030.75
+  },
+  "market_simulation": {
+    "events_processed": 500000,
+    "total_time_seconds": 3.3509271144866943,
+    "throughput_eps": 149212.43671293388,
+    "trades_executed": 404101,
+    "avg_slippage_bps": 2.5825096863411874,
+    "total_volume": 10312030
+  },
+  "slippage_prediction": {
+    "ml_mae": 0.42138415336320084,
+    "baseline_mae": 7.429304200335895,
+    "improvement_pct": 94.32808050390305,
+    "r2_score": 0.9971301150715769
+  },
+  "targets_achieved": {
+    "throughput_500k": true,
+    "microsecond_latency": 1.0,
+    "slippage_improvement_40pct": true,
+    "multi_venue": true
+  },
+  "summary": {
+    "max_throughput_eps": 5676216.5629575895,
+    "min_latency_us": 0.0974305,
+    "slippage_improvement_pct": 94.32808050390305,
+    "num_venues": 8
+  }
+}
